@@ -25,7 +25,7 @@ C. Pemilihan Lisensi Distribusi
 Saya memilih MIT License karena ingin aplikasi kasir temara coffe dapat dimanfaatkan secara luas oleh komunitas developer lain untuk dipelajari dan dikembangkan lebih lanjut. Lisensi ini fleksibel namun tetap melindungi nama saya sebagai pembuat asli melalui kewajiban pencantuman atribusi.
 3.	Draf Berkas LICENSE (Siap Diunggah ke Repositori / GitHub):
 MIT License
-Copyright (c) 2026 Dinda Aulia Putri 
+Copyright (c) 2026 Dinda Aulia Putri
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
