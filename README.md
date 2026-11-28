@@ -17,6 +17,13 @@ dilindungi undang-undang.
 2.	Merek (Trademark):
 ○	Nama Brand: Kasir temara coffe
 ○	Logo & Elemen Visual: logo ikon berbentuk mesin kasir minimalis yang bergra-dasi warnanya coklat-crem
+
+
+![image alt](<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/442e900c-83c2-431f-a54d-73131874afac" />)
+
+
+
+
 Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan nama atau logo yang membingungkan konsumen.
 
 C. Pemilihan Lisensi Distribusi
