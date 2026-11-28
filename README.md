@@ -11,7 +11,7 @@ B. Analisis Perlindungan HAKI Produk
 ■	Kode Sumber (Source Code) Flutter/Dart untuk antarmuka pengguna (frontend) dan REST API Node.js (backend).
 ■	Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file layout, skema warna, dan ikon kustom).
 ■	Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk kasir.
-○	Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Muhammad Farhan. Seluruh hak
+○	Pernyataan Hak Cipta: Hak Cipta © 2026 oleh DINDA AULIA PUTRI. Seluruh hak
 dilindungi undang-undang.
 
 2.	Merek (Trademark):
