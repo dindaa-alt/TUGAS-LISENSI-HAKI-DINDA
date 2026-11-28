@@ -4,6 +4,7 @@ Identitas Produk Perangkat Lunak
 1.	Nama Aplikasi / Software: Kasir temara coffe
 2.	Kategori Produk: Makanan & Minuman 
 3.	Deskripsi Singkat Fungsi Aplikasi: Fungsi aplikasi ini menyediakan pilihan pembayaran yang fleksibel,asset design UI / UX di figma, User manual
+
 B. Analisis Perlindungan HAKI Produk
 1.	Hak Cipta (Copyright):
 ○	Objek Yang Dilindungi:
@@ -12,6 +13,7 @@ B. Analisis Perlindungan HAKI Produk
 ■	Dokumen Petunjuk Penggunaan (User Manual) berbentuk PDF untuk kasir.
 ○	Pernyataan Hak Cipta: Hak Cipta © 2026 oleh Muhammad Farhan. Seluruh hak
 dilindungi undang-undang.
+
 2.	Merek (Trademark):
 ○	Nama Brand: Kasir temara coffe
 ○	Logo & Elemen Visual: logo ikon berbentuk mesin kasir minimalis yang bergra-dasi warnanya coklat-crem
