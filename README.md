@@ -19,7 +19,7 @@ dilindungi undang-undang.
 ○	Logo & Elemen Visual: logo ikon berbentuk mesin kasir minimalis yang bergra-dasi warnanya coklat-crem
 
 
-![image alt](<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/442e900c-83c2-431f-a54d-73131874afac" />)
+![image alt](https://github.com/dindaa-alt/TUGAS-LISENSI-HAKI-DINDA/blob/main/WhatsApp%20Image%202026-11-27%20at%2011.50.27.jpeg?raw=true)
 
 
 
